@@ -1,0 +1,4 @@
+app
+main
+*.dSYM/
+.DS_Store
