@@ -60,7 +60,7 @@ int main() {
 
       }
       
-      exit: break;
+      
     }
     
 }
